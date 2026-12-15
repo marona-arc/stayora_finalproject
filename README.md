@@ -13,15 +13,14 @@ The project was built for the Web Programming course, Faculty of Computers and D
 
 | Full name | Student ID | Main contribution |
 |---|---|---|
-| _Merna Aly Abdelmoniem_ | _2403244730_ | __ |
-| _mariam mohamed ezzat_ | _2403243616_ | __ |
-| _mariam alaa mohamed _ | _2402242542_ | __ |
-| _Mariam Bahi Helmi Fahmi _ | _2403243429_ | __ |
-| _Mohammad Hesham Hassan_ | _2403243132_ | __ |
-| _Mariam mohamed ahmed ebrahim eliwa_ | _2403245573_ | __ |
-| _Mohammad Magdy Ibrahim _ | _2403248167_ | __ |
+| _Merna Aly Abdelmoniem_ | _2403244730_ | _Built the shared layout, light/dark themes, responsive design and local storage (main.js, storage.js, style.css, themes.css, responsive.css)_ |
+| _mariam mohamed ezzat_ | _2403243616_ | _Built the Express server, the API routes with validation and errors, and the MongoDB models (server.js, models)_ |
+| _mariam alaa mohamed _ | _2402242542_ | _Built the stay details page, reviews display, booking and confirmation pages (details, reviews, booking, confirmation)_ |
+| _Mariam Bahi Helmi Fahmi _ | _2403243429_ | _Built the Explore page with filters and the map, and the Destinations page (explore, map, destinations, data.js)_ |
+| _Mohammad Hesham Hassan_ | _2403243132_ | _ Built the home page from the Figma design in light and dark mode (index.html, home.css, home.js)_ |
+| _Mariam mohamed ahmed ebrahim eliwa_ | _2403245573_ | _Built the login/register, account, favorites and About pages (auth, account, favorites, about, pages.css)_ |
+| _Mohammad Magdy Ibrahim _ | _2403248167_ | _Built the Manage Stays page (add, edit, delete), the database seed data and the API tests (manage, data.js, seed.js, api-test.js)_ |
 
-_Replace the placeholders with the real names, student IDs and contributions before submitting._
 
 ## Tech stack
 
