@@ -1,0 +1,14 @@
+# Dependencies (re-created with "npm install")
+node_modules/
+
+# Environment variables: never commit the real .env (copy .env.example instead)
+.env
+.env.*
+!.env.example
+
+# Logs and OS / editor files
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

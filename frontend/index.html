@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stayora - Find your next stay</title>
+  <meta name="description" content="Stayora is a premium accommodation discovery and booking demo: hotels, resorts, apartments and villas in six countries.">
+  <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+  <!-- Apply the saved theme before the page is painted (prevents a flash of the wrong theme). -->
+  <script>
+    try { if (JSON.parse(localStorage.getItem("stayora_theme")) === "dark") document.documentElement.setAttribute("data-theme", "dark"); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<!-- The homepage recreates the Figma "Premium Stays" landing page (frame 1280 x 4888).
+     Every block below is positioned with the coordinates measured in Figma; see css/home.css. -->
+<body class="home" data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="h-page">
+
+    <!-- ================= HERO (Figma y 0 - 785) ================= -->
+    <header class="h-hero" id="top">
+      <img class="h-hero__img" src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1280&h=785&q=70"
+           width="1280" height="785" alt="" fetchpriority="high">
+      <div class="h-hero__overlay"></div>
+      <div class="h-hero__glow" aria-hidden="true"></div>
+
+      <div class="h-frame h-hero__frame">
+        <a class="h-logo" href="index.html" aria-label="Stayora home">Stayora</a>
+
+        <button class="h-menu-toggle" type="button" data-menu-toggle aria-controls="home-nav" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="h-nav" id="home-nav" aria-label="Main navigation">
+          <ul class="h-nav__list">
+            <li><a href="index.html" data-nav="home">Home</a></li>
+            <li><a href="explore.html" data-nav="explore">Explore</a></li>
+            <li><a href="destinations.html" data-nav="destinations">Destinations</a></li>
+            <li><a href="about.html" data-nav="about">About us</a></li>
+            <li><a href="favorites.html" data-nav="favorites">Favorites</a></li>
+          </ul>
+          <div class="h-nav__tools">
+            <a class="h-tool" href="auth.html" data-account-link aria-label="Log in or create an account" title="Log in">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 21c.8-4.2 4-6.5 8-6.5s7.2 2.3 8 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span class="h-tool__label" data-account-label>Log in</span>
+            </a>
+            <button class="h-tool" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark theme" title="Dark theme">
+              <svg class="theme-icon--moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              <svg class="theme-icon--sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span class="h-tool__label">Theme</span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Book Now opens the search dialog (destination, dates, guests). -->
+        <button class="h-book-btn" type="button" id="open-search" aria-haspopup="dialog">Book Now</button>
+
+        <span class="h-hero__line" aria-hidden="true"></span>
+
+        <h1 class="h-hero__title">Find Your Next Stay &ndash; Unwind in Comfort, Anywhere</h1>
+        <p class="h-hero__subtitle">Discover handpicked hotels, resorts, apartments and villas across six countries.</p>
+
+        <a class="h-scroll" href="#main" aria-label="Scroll to the about section">
+          <svg viewBox="0 0 23 23" width="23" height="23" aria-hidden="true"><path d="M5 8.5l6.5 6.5L18 8.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- ================= ABOUT (Figma y 885 - 1105) ================= -->
+      <section class="h-about" aria-labelledby="about-heading">
+        <div class="h-frame">
+          <div class="h-counter" aria-label="12 handpicked stays">
+            <span class="h-counter__border" aria-hidden="true"></span>
+            <span class="h-counter__gap h-counter__gap--top" aria-hidden="true"></span>
+            <span class="h-counter__gap h-counter__gap--bottom" aria-hidden="true"></span>
+            <span class="h-counter__number" aria-hidden="true">12</span>
+            <span class="h-counter__label" aria-hidden="true">Handpicked<br>stays</span>
+          </div>
+
+          <p class="h-label h-about__label">About Us</p>
+          <h2 class="h-about__heading" id="about-heading">Who We Are: Crafting Memorable Stays, One Destination at a Time</h2>
+
+          <p class="h-about__text">At our core, we believe every journey deserves a place that feels like home, so we bring together carefully chosen hotels, beach resorts, city apartments and private villas across six countries, show every price clearly in its local currency, and make each stay easy to save, compare and book, so you can spend less time searching and more time enjoying the places, people and moments that make a trip worth remembering.</p>
+
+          <!-- Light-theme-only leftover row found in the Figma file (node 5:90, x=27 y=1037,
+               text colour #ECECEC on #F7F7F7, overlapping the About text). It is kept in the markup with the
+               measured values but hidden by default (see .h-services-row--ghost in css/home.css);
+               remove "display: none" there to show it. -->
+          <div class="h-services-row h-services-row--ghost light-only" aria-hidden="true">
+            <div class="h-service"><span class="h-service__icon"><img src="assets/icons/service-spa.svg" width="34" height="34" alt=""></span><p class="h-service__title">Spa</p><p class="h-service__text">Unwind with massages, hammams and wellness treatments at our spa resorts and city hotels.</p></div>
+            <div class="h-service"><span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span><p class="h-service__title">Shuttle</p><p class="h-service__text">Airport shuttles are offered at many properties, and you can filter for them when you explore stays.</p></div>
+            <div class="h-service"><span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span><p class="h-service__title">Security</p><p class="h-service__text">Round-the-clock reception, secure access and in-room safes help you relax wherever you stay.</p></div>
+            <div class="h-service"><span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span><p class="h-service__title">Dining</p><p class="h-service__text">On-site restaurants serve local and international dishes, from fresh seafood to classic bistro plates.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= STAY TYPES (Figma y 1263 - 1636, cards 254 x 373) ================= -->
+      <section class="h-rooms" aria-label="Browse by type of stay">
+        <div class="h-frame">
+          <ul class="h-rooms__list">
+            <li class="h-room h-room--1">
+              <a href="explore.html?type=Hotel" aria-label="Explore hotels">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=254&h=373&q=70" width="254" height="373" alt="Hotel bedroom with a wooden bed and a garden view" loading="lazy">
+                <span class="h-room__label">Hotels</span>
+              </a>
+            </li>
+            <li class="h-room h-room--2">
+              <a href="explore.html?type=Resort" aria-label="Explore resorts">
+                <img src="https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd?auto=format&fit=crop&w=254&h=373&q=70" width="254" height="373" alt="Palm trees around a resort swimming pool" loading="lazy">
+                <span class="h-room__label">Resorts</span>
+              </a>
+            </li>
+            <li class="h-room h-room--3">
+              <a href="explore.html?type=Apartment" aria-label="Explore apartments">
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=254&h=373&q=70" width="254" height="373" alt="Bright apartment living room" loading="lazy">
+                <span class="h-room__label">Apartments</span>
+              </a>
+            </li>
+            <li class="h-room h-room--4">
+              <a href="explore.html?type=Villa" aria-label="Explore villas">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=254&h=373&q=70" width="254" height="373" alt="Modern white villa under a blue sky" loading="lazy">
+                <span class="h-room__label">Villas</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= SERVICES (Figma y 1748 - 2358) ================= -->
+      <section class="h-services" id="services" aria-labelledby="services-heading">
+        <div class="h-frame">
+          <p class="h-label h-services__label">Our Services</p>
+          <h2 class="h-services__heading" id="services-heading">Experience comfort, convenience, and care</h2>
+
+          <!-- Row A (3 items) -->
+          <ul class="h-services-row h-services-row--a">
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title h-service__title--serif">Wi-Fi</h3>
+              <p class="h-service__text">Fast, free wireless internet in rooms and lounges at most of our stays, so you can plan, work and share every moment.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Parking</h3>
+              <p class="h-service__text">On-site or nearby parking is listed on every stay page, with a filter that shows only the properties that offer it.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Housekeeping</h3>
+              <p class="h-service__text">Daily housekeeping keeps hotel and resort rooms fresh, with flexible cleaning on request for apartments and villas.</p>
+            </li>
+          </ul>
+
+          <!-- Row B (4 items) -->
+          <ul class="h-services-row h-services-row--b">
+            <li class="h-service h-service--tall">
+              <span class="h-service__icon"><img src="assets/icons/service-laundry.svg" width="36" height="36" alt=""></span>
+              <h3 class="h-service__title">Laundry</h3>
+              <p class="h-service__text">Same-day laundry and pressing at many properties, plus washing machines in our serviced apartments and villas.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-concierge.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Concierge</h3>
+              <p class="h-service__text">Friendly teams who help with restaurant tables, tours, transfers and local tips throughout your stay.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Breakfast</h3>
+              <p class="h-service__text">Start the day well with rooms that include breakfast, from local classics to generous international buffets.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Gym</h3>
+              <p class="h-service__text">Keep up your routine in fitness rooms with modern equipment at many of our hotels and resorts.</p>
+            </li>
+          </ul>
+
+          <!-- Row C (4 items) - present in the Light Theme frame only -->
+          <ul class="h-services-row h-services-row--c light-only">
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-spa.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Spa</h3>
+              <p class="h-service__text">Unwind with massages, hammams and wellness treatments at our spa resorts and city hotels.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Shuttle</h3>
+              <p class="h-service__text">Airport shuttles are offered at many properties, and you can filter for them when you explore stays.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Security</h3>
+              <p class="h-service__text">Round-the-clock reception, secure access and in-room safes help you relax wherever you stay.</p>
+            </li>
+            <li class="h-service">
+              <span class="h-service__icon"><img src="assets/icons/service-window.svg" width="34" height="34" alt=""></span>
+              <h3 class="h-service__title">Dining</h3>
+              <p class="h-service__text">On-site restaurants serve local and international dishes, from fresh seafood to classic bistro plates.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= WHY CHOOSE US (Figma y 2491 - 2929) ================= -->
+      <section class="h-why" aria-labelledby="why-heading">
+        <div class="h-frame">
+          <img class="h-why__img" src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=471&h=438&q=70"
+               width="471" height="438" alt="A large swimming pool surrounded by palm trees" loading="lazy">
+          <span class="h-why__award" aria-hidden="true"><img src="assets/icons/award.svg" width="57" height="47" alt=""></span>
+
+          <p class="h-label h-why__label">Why choose us</p>
+          <h2 class="h-why__heading" id="why-heading">Unmatched quality, trust, and service</h2>
+
+          <!-- FAQ accordion: each question is a button that opens its answer. -->
+          <div class="h-faq" id="faq">
+            <div class="h-faq__item">
+              <h3 class="h-faq__q"><button type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">What amenities are included?<span class="h-faq__icon" aria-hidden="true"></span></button></h3>
+              <p class="h-faq__a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>Every stay page lists its amenities, such as pools, parking or breakfast, and the explore filters show only the stays that have what you need.</p>
+            </div>
+            <div class="h-faq__item">
+              <h3 class="h-faq__q"><button type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">Is breakfast included?<span class="h-faq__icon" aria-hidden="true"></span></button></h3>
+              <p class="h-faq__a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>It depends on the room, and rooms that include breakfast show it in their amenity list on the stay details page.</p>
+            </div>
+            <div class="h-faq__item">
+              <h3 class="h-faq__q"><button type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">Are pets allowed?<span class="h-faq__icon" aria-hidden="true"></span></button></h3>
+              <p class="h-faq__a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>Pet policies differ between properties, so add your pet's details in the special requests box when you book.</p>
+            </div>
+            <div class="h-faq__item">
+              <h3 class="h-faq__q"><button type="button" aria-expanded="true" aria-controls="faq-a4" id="faq-q4">How can I book?<span class="h-faq__icon" aria-hidden="true"></span></button></h3>
+              <p class="h-faq__a" id="faq-a4" role="region" aria-labelledby="faq-q4">Booking is easy: choose your stay and room, pick your dates and guests, then confirm with our simulated checkout, where no real payment is taken.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TESTIMONIALS (Figma y 3041 - 3428) ================= -->
+      <section class="h-testimonials" aria-labelledby="testimonials-heading">
+        <div class="h-frame">
+          <p class="h-label h-testimonials__label">Testimonials</p>
+          <h2 class="h-testimonials__heading" id="testimonials-heading">What our clients say</h2>
+
+          <button class="h-arrow h-arrow--prev" type="button" id="testimonial-prev" aria-label="Previous testimonials">
+            <svg viewBox="0 0 35 35" width="35" height="35" aria-hidden="true"><circle class="h-arrow__disc" cx="17.5" cy="17.5" r="14"/><path class="h-arrow__glyph" d="M24.5 17.5h-13M17 11.6l-5.9 5.9 5.9 5.9"/></svg>
+          </button>
+          <button class="h-arrow h-arrow--next" type="button" id="testimonial-next" aria-label="Next testimonials">
+            <svg viewBox="0 0 35 35" width="35" height="35" aria-hidden="true"><circle class="h-arrow__disc" cx="17.5" cy="17.5" r="14"/><path class="h-arrow__glyph" d="M10.5 17.5h13M18 11.6l5.9 5.9-5.9 5.9"/></svg>
+          </button>
+
+          <!-- Cards are created by js/home.js from the reviews and stays loaded from the API (MongoDB) -->
+          <div class="h-testimonials__track" id="testimonial-track" aria-live="polite"></div>
+
+          <div class="h-dots" id="testimonial-dots" role="group" aria-label="Choose testimonials page"></div>
+        </div>
+      </section>
+
+      <!-- ================= DESTINATIONS / SERVICE AREAS (Figma y 3508 - 4327) ================= -->
+      <section class="h-areas" aria-labelledby="areas-heading">
+        <div class="h-frame h-areas__frame">
+          <p class="h-label h-areas__label">Destinations</p>
+          <h2 class="h-areas__heading" id="areas-heading">Explore Our Six Destination Countries</h2>
+          <p class="h-areas__text">Browse our six destination countries, from beach resorts and city hotels to mountain lodges and pool villas, then use the arrows or the pictures to pick a place and see every stay available there.</p>
+
+
+          <!-- Destination slider (js/home.js) -->
+          <div class="h-slider" id="destination-slider">
+            <span class="h-slider__line" aria-hidden="true"></span>
+            <span class="h-slider__indicator" id="slider-indicator" aria-hidden="true"></span>
+            <button class="h-slider__side h-slider__side--prev" type="button" id="slider-prev" aria-label="Previous destination">
+              <img id="slider-prev-img" src="https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&fit=crop&w=451&h=317&q=70" width="451" height="317" alt="" loading="lazy">
+            </button>
+            <a class="h-slider__main" id="slider-main" href="explore.html?country=France">
+              <img id="slider-main-img" src="https://images.unsplash.com/photo-1509439581779-6298f75bf6e5?auto=format&fit=crop&w=663&h=467&q=70" width="663" height="467" alt="The Arc de Triomphe in Paris" loading="lazy">
+            </a>
+            <button class="h-slider__side h-slider__side--next" type="button" id="slider-next" aria-label="Next destination">
+              <img id="slider-next-img" src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=663&h=467&q=70" width="663" height="467" alt="" loading="lazy">
+            </button>
+            <p class="h-slider__name" id="slider-name" aria-live="polite">France</p>
+            <p class="h-slider__caption">Find<br>your destination</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CALL TO ACTION (Figma y 4446) ================= -->
+      <section class="h-cta" aria-label="Start exploring">
+        <div class="h-frame">
+          <div class="h-cta__box">
+            <p class="h-cta__text">Discover your ideal getaway effortlessly: browse our curated stays and enjoy exceptional comfort and convenience.</p>
+            <a class="h-cta__btn" href="explore.html">Explore Stays to book your premium stay</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER (Figma y 4612 - 4888) ================= -->
+    <footer class="h-footer">
+      <div class="h-frame h-footer__top">
+        <a class="h-footer__logo" href="index.html">Stayora</a>
+        <nav class="h-footer__col h-footer__col--1" aria-label="Footer">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </nav>
+        <nav class="h-footer__col h-footer__col--2" aria-label="Footer more">
+          <ul>
+            <li><a href="about.html#contact">Contact Us</a></li>
+            <li><a href="destinations.html">Locations</a></li>
+            <li><a href="about.html#privacy">Privacy policy</a></li>
+          </ul>
+        </nav>
+        <div class="h-footer__col h-footer__col--3">
+          <h2 class="h-footer__title">Contact Info</h2>
+          <p class="h-footer__phone"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3.2 1.5h2.6l1.2 3.2-1.6 1.1a8.5 8.5 0 0 0 4.8 4.8l1.1-1.6 3.2 1.2v2.6a1.6 1.6 0 0 1-1.7 1.6A12.6 12.6 0 0 1 1.6 3.2 1.6 1.6 0 0 1 3.2 1.5z" fill="#393C42"/></svg>Demo line only</p>
+          <p class="h-footer__place"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M6 11.5S1.5 7.4 1.5 4.6a4.5 4.5 0 0 1 9 0c0 2.8-4.5 6.9-4.5 6.9z" fill="#393C42"/><circle cx="6" cy="4.6" r="1.6" fill="#FFFFFF"/></svg>Alexandria, Egypt</p>
+        </div>
+        <ul class="h-footer__col h-footer__col--4" aria-label="Email addresses (demo)">
+          <li>hello@stayora.example</li>
+          <li>stays@stayora.example</li>
+          <li>help@stayora.example</li>
+        </ul>
+      </div>
+      <div class="h-footer__bar">
+        <div class="h-frame h-footer__bar-inner">
+          <p class="h-footer__copy">&copy; <span data-year>2026</span> Stayora. All Rights Reserved.</p>
+          <div class="h-footer__social">
+            <button type="button" class="h-social" data-social="LinkedIn" aria-label="Stayora on LinkedIn">
+              <svg viewBox="0 0 16 16" width="16.4" height="16.4" aria-hidden="true"><path d="M3.6 5.6H.8V15h2.8V5.6zM2.2 1a1.6 1.6 0 1 0 0 3.2A1.6 1.6 0 0 0 2.2 1zM15.2 9.6c0-2.7-1.5-4.2-3.4-4.2-1.5 0-2.3.8-2.6 1.4V5.6H6.4V15h2.8v-5c0-1.3.6-2.1 1.7-2.1s1.5.8 1.5 2.1v5h2.8V9.6z"/></svg>
+            </button>
+            <button type="button" class="h-social" data-social="Instagram" aria-label="Stayora on Instagram">
+              <svg viewBox="0 0 20 20" width="20.1" height="20.1" aria-hidden="true"><rect x="2.6" y="2.6" width="14.8" height="14.8" rx="4" fill="none" stroke-width="1.6"/><circle cx="10" cy="10" r="3.5" fill="none" stroke-width="1.6"/><circle cx="14.5" cy="5.5" r="1"/></svg>
+            </button>
+            <button type="button" class="h-social" data-social="Facebook" aria-label="Stayora on Facebook">
+              <svg viewBox="0 0 20 20" width="20.1" height="20.1" aria-hidden="true"><path d="M11.4 19.4v-8.2h2.8l.4-3.1h-3.2V6.2c0-.9.3-1.5 1.6-1.5h1.7V1.9a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3v2H5.2v3.1H8v8.2h3.4z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ================= SEARCH DIALOG (opened by "Book Now") ================= -->
+  <dialog class="modal" id="search-dialog" aria-labelledby="search-title">
+    <div class="modal__header">
+      <h2 id="search-title">Find your stay</h2>
+      <button class="modal__close" type="button" id="close-search" aria-label="Close search">&times;</button>
+    </div>
+    <form class="modal__body" id="search-form" novalidate>
+      <div class="field">
+        <label for="search-destination">Destination or stay name</label>
+        <input id="search-destination" name="q" type="text" list="search-suggestions" placeholder="e.g. Egypt, Paris, Ocean Bliss" autocomplete="off">
+        <datalist id="search-suggestions"></datalist>
+        <p class="hint">Search by country, city, area or property name. Leave empty to see every stay.</p>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="search-checkin">Check-in</label>
+          <input id="search-checkin" name="checkIn" type="date">
+        </div>
+        <div class="field">
+          <label for="search-checkout">Check-out</label>
+          <input id="search-checkout" name="checkOut" type="date">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label for="search-adults">Adults</label>
+          <input id="search-adults" name="adults" type="number" min="1" max="10" value="2">
+        </div>
+        <div class="field">
+          <label for="search-children">Children</label>
+          <input id="search-children" name="children" type="number" min="0" max="10" value="0">
+        </div>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit">Search stays</button>
+    </form>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
