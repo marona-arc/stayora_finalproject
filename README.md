@@ -13,13 +13,13 @@ The project was built for the Web Programming course, Faculty of Computers and D
 
 | Full name | Student ID | Main contribution |
 |---|---|---|
-| _Team member 1_ | _ID_ | _e.g. Back-end: server.js routes and error handling_ |
-| _Team member 2_ | _ID_ | _e.g. Database: Mongoose models, data.js and seed.js_ |
-| _Team member 3_ | _ID_ | _e.g. Manage page (add, edit, delete)_ |
-| _Team member 4_ | _ID_ | _e.g. Connecting landing, listing and details pages with fetch()_ |
-| _Team member 5_ | _ID_ | _e.g. Reviews form (second collection)_ |
-| _Team member 6_ | _ID_ | _e.g. Testing, README and screenshots_ |
-| _Team member 7_ | _ID_ | _e.g. Figma landing page and themes (Phase 1)_ |
+| _Merna Aly Abdelmoniem_ | _2403244730_ | __ |
+| _mariam mohamed ezzat_ | _2403243616_ | __ |
+| _mariam alaa mohamed _ | _2402242542_ | __ |
+| _Mariam Bahi Helmi Fahmi _ | _2403243429_ | __ |
+| _Mohammad Hesham Hassan_ | _2403243132_ | __ |
+| _Mariam mohamed ahmed ebrahim eliwa_ | _2403245573_ | __ |
+| _Mohammad Magdy Ibrahim _ | _2403248167_ | __ |
 
 _Replace the placeholders with the real names, student IDs and contributions before submitting._
 
